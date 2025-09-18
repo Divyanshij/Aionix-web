@@ -1,0 +1,32 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    color: rgb(255, 255, 255);
+  }
+  
+  .logo{
+  height: 80px;  
+  width: auto;       
+  object-fit: contain;
+  display: block;
+  padding: 30px 90px ;
+  }
+
+  .nav-links {
+    display: flex;
+    list-style: none;
+    gap:100px;
+    font-size: 20px;
+    font-weight: 300;
+    padding: 40px 90px ;
+  }
+  
+  
+  .nav-links li:hover {
+   color:#1ebcff;
+   cursor: pointer;
+  }
+  

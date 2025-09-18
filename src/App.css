@@ -1,0 +1,9 @@
+body, html, #root, .app {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    font-family: "Poppins", sans-serif;
+    background-color: black;
+  }
+  

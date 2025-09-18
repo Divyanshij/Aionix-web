@@ -1,0 +1,9 @@
+.background {
+    position: absolute;
+    inset: 0;
+    background: url("C:\Practice react\my-react-app\public\Background-image.png")
+      no-repeat center center/cover;
+    filter: brightness(0.6);
+    z-index: -1;
+  }
+  

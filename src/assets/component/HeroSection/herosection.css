@@ -1,0 +1,52 @@
+.hero {
+    position: relative;
+    top: 10%;
+    left: 10%;
+    color: white;
+  }
+  
+  /* Text Animation */
+  .hero-text {
+    font-size: 3rem;
+    font-weight: 600;
+    opacity: 0;
+    transform: translateX(-100px);/* Start from right */
+    animation: slideIn 1s ease-out forwards;
+    animation-delay: 1s; /* Wait 1s before showing */
+    
+  }
+  
+  /* Button Animation */
+  .hero-btn {
+    margin-top: 40px;
+    padding: 12px 30px;
+    font-size: 16px;
+    font-weight: 600;
+    border: 2px solid #1ebcff;
+    background: transparent;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    opacity: 0;
+    transform: translateX(-100px);
+    animation: slideIn 1s ease-out forwards;
+    animation-delay: 2s; /* Button appears after text */
+    font-family: 'Times New Roman', Times, serif;
+ 
+  }
+  
+
+.hero-btn:hover{
+    background-color:#1ebcff;
+    color: black;  
+     background: linear-gradient(to right, #0072ff, #00c6ff); /* reverse on hover */
+    transform: scale(1.05);
+}
+  /* Keyframes */
+  @keyframes slideIn {
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+  
